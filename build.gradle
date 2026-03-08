@@ -34,6 +34,10 @@ dependencies {
 	// for reducing boiler plate
 	compileOnly 'org.projectlombok:lombok'
 	annotationProcessor 'org.projectlombok:lombok'
+	//for twilio
+	implementation 'com.twilio.sdk:twilio:9.14.1'
+	implementation 'org.springframework.boot:spring-boot-starter-mail'
+
 }
 
 tasks.named('test') {

@@ -41,7 +41,12 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(TransactionFailedException.class)
     public ResponseEntity<TransactionResDTO> transactionFailedException(TransactionFailedException exception) {
         String message = exception.getMessage();
-        TransactionResDTO responseInfo = new TransactionResDTO(Constants.Status.FAILED, message);
+
+        TransactionResDTO responseInfo =
+                TransactionResDTO.builder()
+                        .status(Constants.Status.FAILED)
+                        .message(message)
+                        .build();
         return ResponseEntity.status(HttpStatus.NOT_FOUND)
                 .contentType(MediaType.APPLICATION_XML)
                 .body(responseInfo);

@@ -13,7 +13,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
-@RequestMapping(path = "/bank", produces = {"application/xml"})
+    @RequestMapping(path = "/bank", produces = {"application/xml"})
 public class BankController {
 
     private final BankService bankService;

@@ -14,4 +14,14 @@ import lombok.NoArgsConstructor;
 public class TransactionResDTO {
     public String status;
     public String message;
+    private String transactionId;
+
+//    public String getTransactionId() {
+//        return "1234";
+//    }
+//
+//    public String getStatus() {
+//        return "SUCCESS";
+//
+//    }
 }

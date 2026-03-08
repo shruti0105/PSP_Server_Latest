@@ -41,4 +41,7 @@ public class AccountInfo {
     @Column
     private String mobileNo;
 
+    @Column
+    private String email;
+
 }

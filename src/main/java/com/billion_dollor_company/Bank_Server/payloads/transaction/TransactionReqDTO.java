@@ -27,4 +27,13 @@ public class TransactionReqDTO {
     @NotNull(message = "The encrypted password field cannot be empty")
     private String encryptedPassword;
 
+    private String requestId;
+
+//    public String getPayerMobileNumber() {
+//        return "+919325591558";
+//    }
+//
+//    public Object getAmount() {
+//        return 125;
+//    }
 }
